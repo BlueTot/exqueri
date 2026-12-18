@@ -4,6 +4,9 @@ The initial building/running implementation and its supported subset are
 documented in [the implementation guide](implementation.md). The remaining
 features below are proposals unless that guide explicitly lists them as supported.
 
+For the proposed verification milestone, see the [implementation plan](verification-plan.md),
+[contract API](verification-api.md) and [research and benchmarks](verification-research.md).
+
 **Status** — proposed Python-embedded language targeting Qiskit. The examples are a specification for a future version of `exqueri`. The existing repository implements a subset with different names and execution semantics.
 
 The central design decision is that **expressions describe properties, and operations say what to do with them**. Given `p = (x == 6)`, a program can coherently control a reversible operation with `qif(p)`, change relative phase with `phase(pi * p)`, or observe the property with `measure(p)`. Only the third produces a classical answer.
